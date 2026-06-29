@@ -1,0 +1,21 @@
+From: "PayPal Support" <support@paypal-secure.xyz>
+To: victim@gmail.com
+Reply-To: attacker@gmail.com
+Subject: URGENT: Your account has been suspended!
+Date: Wed, 18 Jun 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear Customer,
+
+Your PayPal account has been SUSPENDED due to suspicious activity.
+You must verify your identity immediately or your account will be permanently closed.
+
+Click here to restore access: http://192.168.1.1/paypal/login
+Or visit: http://bit.ly/paypal-verify-now
+
+Please enter your password, credit card number and SSN to confirm your identity.
+
+Act now — you have 24 hours before your account is deleted.
+
+PayPal Security Team
